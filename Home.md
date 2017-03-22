@@ -1,0 +1,22 @@
+Welcome to the migra-map wiki!
+
+MIGRA MAP
+
+Supporting Guillermo Roja's enhancement & update of MigraMap (part of the Immigration Task Force breakout group)
+
+Relevant Links
+
+Github: https://github.com/chi-immigration-task-force/migra-map
+
+Original MigraMap: https://migramap.latinorebels.com/
+
+Slack: http://slackme.chihacknight.org/
+
+Searchable Map Template: http://derekeder.com/searchable_map_template/
+
+Non-Techie Tasks
+
+2017 Deportation Defense Groups
+https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2O8Y/edit?usp=sharing
+
+2017 Immigration Raids https://docs.google.com/spreadsheets/d/1WwPLjckt2QyIDfTmbOW03hWJYY2RbeOfbL1VHzYaosc/edit?usp=sharing
