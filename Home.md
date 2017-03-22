@@ -1,3 +1,7 @@
+*****THIS SUNDAY 3/26! ALL-DAY HACK SESSION AT LA CATRINA 1011 W 18th ST (PILSEN) 10AM-4PM
+https://www.facebook.com/events/1305764062804017/ ******
+
+
 Welcome to the migra-map wiki!
 
 MIGRA MAP
