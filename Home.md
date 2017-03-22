@@ -19,6 +19,7 @@ Slack: http://slackme.chihacknight.org/
 Searchable Map Template: http://derekeder.com/searchable_map_template/
 
 Non-Techie Tasks
+Google Drive: https://drive.google.com/open?id=0B2Ge4r-lXsdbU0ZBaDN5RU9GNEE
 
 2017 Deportation Defense Groups
 https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2O8Y/edit?usp=sharing
