@@ -25,3 +25,8 @@ Google Drive: https://drive.google.com/open?id=0B2Ge4r-lXsdbU0ZBaDN5RU9GNEE
 https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2O8Y/edit?usp=sharing
 
 2017 Immigration Raids https://docs.google.com/spreadsheets/d/1WwPLjckt2QyIDfTmbOW03hWJYY2RbeOfbL1VHzYaosc/edit?usp=sharing
+
+2017 ICE FOIA REQUESTS
+Figure out FOIA process/letter (Laura)
+How many actions have you done? (targeted enforcement, workplace criminal investigation) 
+https://docs.google.com/spreadsheets/d/1um-s8jUL-8wJjumezwnQDe8rSYRRkTOolGIuFOdv8pk/edit?usp=sharing
