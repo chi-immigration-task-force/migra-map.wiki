@@ -1,10 +1,8 @@
-*****THIS SUNDAY 3/26! ALL-DAY HACK SESSION AT LA CATRINA 1011 W 18th ST (PILSEN) 10AM-4PM
-https://www.facebook.com/events/1305764062804017/ ******
+*****NEXT ALL-DAY HACK SESSION IS SUNDAY 4/9 10AM-4PM AT LA CATRINA 1011 W 18th ST (PILSEN). ******
+![](https://scontent-ord1-1.xx.fbcdn.net/v/t1.0-9/17457897_1850977055168276_2004956053926534678_n.jpg?oh=bd1f697f84c7aba709690babfa940096&oe=595F42DF)
 
 
 Welcome to the migra-map wiki!
-
-MIGRA MAP
 
 Supporting Guillermo Roja's enhancement & update of MigraMap (part of the Immigration Task Force breakout group)
 
