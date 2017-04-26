@@ -9,6 +9,7 @@ Github: https://github.com/chi-immigration-task-force/migra-map
 Original MigraMap: https://migramap.latinorebels.com/
 
 Slack: http://slackme.chihacknight.org/
+
 Working map: http://migramap.webvirtual.net/
 
 Searchable Map Template: http://derekeder.com/searchable_map_template/
