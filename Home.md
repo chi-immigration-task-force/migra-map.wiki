@@ -1,6 +1,7 @@
 Welcome to the migra-map wiki!
 
 ★★★★ JUNE 2017 GOALS ★★★★
+
 ★ Finalize front-end, design of map
 https://github.com/chi-immigration-task-force/migra-map
 
