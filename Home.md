@@ -11,6 +11,9 @@ https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2
 ★ Continue submitting data using form
 https://goo.gl/forms/CXVIbCAf8UeaN6Jw1
 
+★ Widget that cycles through 4-5 stories of detainees:
+https://docs.google.com/document/d/18tYlaNLGuVFpQRURVCVw2l2bDW9JLp_sVgXCCApcvwA/edit?usp=sharing
+
 ★ Write launch letter
 https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2O8Y/edit?usp=sharing
 
