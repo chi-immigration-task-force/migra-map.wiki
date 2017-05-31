@@ -1,5 +1,19 @@
 Welcome to the migra-map wiki!
 
+JUNE 2017 GOALS
+★ Finalize front-end, design of map
+Github: https://github.com/chi-immigration-task-force/migra-map
+
+★ Collect list of organizations to contact after launch to help share map & REPORT RAIDS
+https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2O8Y/edit?usp=sharing
+
+★ Continue submitting data using form
+https://goo.gl/forms/CXVIbCAf8UeaN6Jw1
+
+★ Write launch letter
+https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2O8Y/edit?usp=sharing
+
+
 Supporting Guillermo Roja's enhancement & update of MigraMap (part of the Immigration Task Force breakout group)
 
 Relevant Links
