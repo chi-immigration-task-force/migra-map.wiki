@@ -1,21 +1,11 @@
 Welcome to the migra-map wiki!
 
-★★★★ JUNE 2017 GOALS ★★★★
-
+WRAP-UP LIST!
 ★ Finalize front-end, design of map
 https://github.com/chi-immigration-task-force/migra-map
 
-★ Collect list of organizations to contact after launch to help share map & REPORT RAIDS
-https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2O8Y/edit?usp=sharing
-
-★ Continue submitting data using form
-https://goo.gl/forms/CXVIbCAf8UeaN6Jw1
-
 ★ Widget that cycles through 4-5 stories of detainees:
 https://docs.google.com/document/d/18tYlaNLGuVFpQRURVCVw2l2bDW9JLp_sVgXCCApcvwA/edit?usp=sharing
-
-★ Write launch letter
-https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2O8Y/edit?usp=sharing
 
 RELEVANT LINKS
 Github: https://github.com/chi-immigration-task-force/migra-map
@@ -35,6 +25,3 @@ https://docs.google.com/spreadsheets/d/1_eVuxm-5wTnQr59mN4T2sxROSnYYF1WNx6iZLqx2
 
 2017 Immigration Raids 
 https://docs.google.com/spreadsheets/d/1WwPLjckt2QyIDfTmbOW03hWJYY2RbeOfbL1VHzYaosc/edit?usp=sharing
-
-2017 ICE FOIA REQUESTS
-https://docs.google.com/spreadsheets/d/1um-s8jUL-8wJjumezwnQDe8rSYRRkTOolGIuFOdv8pk/edit?usp=sharing
