@@ -2,7 +2,8 @@ Welcome to the migra-map wiki!
 
 WRAP-UP LIST!
 ★ Finalize front-end, design of map
-https://github.com/chi-immigration-task-force/migra-map
+Latest Code: https://github.com/chi-immigration-task-force/migra-map
+Latest MigraMap Draft (live site): http://guillermokrh.com.s3-website-us-east-1.amazonaws.com/
 
 ★ Widget that cycles through 4-5 stories of detainees:
 https://docs.google.com/document/d/18tYlaNLGuVFpQRURVCVw2l2bDW9JLp_sVgXCCApcvwA/edit?usp=sharing
@@ -13,8 +14,6 @@ Github: https://github.com/chi-immigration-task-force/migra-map
 Original MigraMap: https://migramap.latinorebels.com/
 
 Slack: http://slackme.chihacknight.org/
-
-Working map: http://migramap.webvirtual.net/
 
 Searchable Map Template: http://derekeder.com/searchable_map_template/
 
